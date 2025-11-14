@@ -1,0 +1,1 @@
+import{j as o}from"./index-C8ubCpr4.js";function n({children:t,className:e="",...r}){return o.jsx("button",{className:`px-4 py-2 rounded-md bg-amber-500 text-white hover:bg-amber-600 ${e}`,...r,children:t})}export{n as B};
